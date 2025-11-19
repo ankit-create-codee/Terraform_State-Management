@@ -1,0 +1,32 @@
+# Terraform working directory
+.terraform/
+
+# Terraform state files (sensitive)
+terraform.tfstate
+terraform.tfstate.*
+*.tfstate
+*.tfstate.*
+
+# State backup folder
+terraform.tfstate.d/
+
+# Terraform lock file (optional to commit, but recommended to ignore for you)
+.terraform.lock.hcl
+
+# Crash logs
+crash.log
+
+# Sensitive variable files
+*.tfvars
+*.tfvars.json
+
+# Key files
+*.pem
+*.key
+*.pub
+
+# Editor/OS backup files
+*.bak
+*.backup
+*.swp
+*.swo
